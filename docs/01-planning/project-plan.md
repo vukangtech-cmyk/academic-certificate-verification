@@ -4,13 +4,13 @@
 
 ## 1. Purpose
 
-To give institutions, employers and regulators a fast and trustworthy way to confirm that an
+To give the college, employers and other institutions a fast and trustworthy way to confirm that an
 academic certificate is genuine and still valid.
 
 ## 2. Scope
 
 **In scope**
-- Registration and approval of issuing institutions
+- Management of the college's authorised issuers
 - Issuing certificates, one at a time and in batches
 - Public verification by file, certificate ID or QR code
 - Revocation and replacement of certificates
@@ -22,29 +22,26 @@ academic certificate is genuine and still valid.
 - A mobile app (the web application must work on phones)
 
 **Release path:** development on a local chain, then a public test network, then a pilot with
-one institution. A wider release is decided after the pilot.
+the college. A wider release is decided after the pilot.
 
 ## 3. Stakeholders
 
 | Stakeholder | Interest |
 |---|---|
-| Regulator or system owner | Controls which institutions may issue; needs oversight |
-| Issuing institutions | Protect their reputation; reduce manual verification work |
+| The college (owner) | Protect its reputation; reduce manual verification work; oversight |
+| Registrar staff | Issue and revoke easily and safely |
 | Graduates | Prove their qualification quickly; have their data protected |
-| Employers and colleges | Trust the result without contacting the institution |
-
-Which body acts as regulator (for example TCU or NACTVET in Tanzania) is still open and
-needs consultation. No institution has been confirmed for the pilot.
+| Employers and institutions | Trust the result without contacting the college |
 
 ## 4. Feasibility
 
 | Area | Assessment |
 |---|---|
 | Technical | Feasible with Solidity, Hardhat, Node.js and MetaMask |
-| Operational | Depends on institutions issuing through the system. Issuing must be simple |
+| Operational | Depends on registrar staff issuing through the system. Issuing must be simple |
 | Economic | Costs: hosting, domain, transaction fees, security review. To be priced in phase 3 |
 | Legal | Must comply with Tanzania's Personal Data Protection Act, 2022. To be reviewed before the pilot |
-| Schedule | Feasible if delivered phase by phase |
+| Schedule | There is a fixed deadline (date to be confirmed). Must-have requirements come first |
 
 ## 5. Method
 
@@ -55,11 +52,11 @@ SDLC with a review at the end of each phase. Implementation is built in small in
 
 | Risk | Effect | Response |
 |---|---|---|
-| An institution's signing key is stolen | Fake certificates are registered | Suspend the institution, revoke records, protect keys |
+| The college's signing key is stolen | Fake certificates are registered | Remove the wallet, revoke records, protect keys |
 | Wrong data is issued | Valid-looking wrong certificate | Review before signing; revoke and reissue |
 | Personal data is exposed | Legal and trust damage | Only hashes on chain; restrict access to backend data |
 | Smart contract defect | Records cannot be trusted | Tests, review, security check before any public release |
-| No institution adopts it | System is unused | Consult an institution early, during requirements |
+| Deadline is missed | Client has no usable system | Build must-have requirements first |
 | Public network fees change | Higher running cost | Batch issuing; choose a low-fee network |
 
 ## 7. Success criteria
@@ -68,11 +65,10 @@ SDLC with a review at the end of each phase. Implementation is built in small in
 - A revoked certificate is always reported as revoked
 - A verifier gets a result without creating an account
 - No personal data is stored on the blockchain
-- A pilot institution can issue and revoke without developer help
+- The college can issue and revoke without developer help
 
-## 8. Open questions for phase 2
+## 8. Decisions and open items
 
-1. Who owns and runs the system?
-2. Which institution will be consulted or join the pilot?
-3. What appears on a certificate, and in what format is it issued?
-4. Is there a required submission date?
+- Owner: the college
+- Certificate format: PDF
+- There is a deadline; the date is still to be confirmed
