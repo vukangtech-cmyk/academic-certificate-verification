@@ -22,7 +22,7 @@ monitoring academic certificates.
 2. To design a smart contract that registers, verifies and revokes certificates.
 3. To develop a web application for the college and for verifiers.
 4. To monitor verification attempts, revocations and suspicious activity.
-5. To test and evaluate the prototype.
+5. To test and evaluate the system.
 
 Users and detailed requirements are in the [requirements specification](docs/02-requirements/srs.md).
 
