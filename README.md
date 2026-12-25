@@ -1,6 +1,6 @@
 # An Integrated Blockchain System for Academic Certificate Verification and Monitoring
 
-A controlled academic prototype that lets an accredited institution register a certificate
+A system that lets an accredited institution register a certificate
 fingerprint on a blockchain, lets anyone check whether a certificate is genuine, and lets a
 regulator monitor what happens.
 
@@ -33,8 +33,19 @@ monitoring academic certificates.
 | Student | Receives the certificate file and shares it |
 | Verifier (employer, college) | Uploads the file or enters its ID to check it, no account needed |
 
-## Out of scope
+## Development process
 
-Real national deployment, payments, and integration with existing institution databases.
+The project follows the Software Development Life Cycle (SDLC), one phase at a time.
+Each phase is reviewed before the next one starts.
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) and [docs/ROADMAP.md](docs/ROADMAP.md).
+| Phase | Output | Status |
+|---|---|---|
+| 1. Planning | [Project plan](docs/01-planning/project-plan.md) | In review |
+| 2. Requirements analysis | Software Requirements Specification | Not started |
+| 3. System design | Architecture, database, contract and UI design | Not started |
+| 4. Implementation | Smart contract, backend, web application | Not started |
+| 5. Testing | Test plan and results | Not started |
+| 6. Deployment | Pilot release and user guides | Not started |
+| 7. Maintenance | Monitoring, fixes, updates | Not started |
+
+An early [architecture sketch](docs/architecture-draft.md) will be revised in phase 3.
